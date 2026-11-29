@@ -653,6 +653,7 @@ db.students.drop()
 
 Now, we have deleted the students collection from the database.
 
+
 ## 💻 Exercises: Day 27
 
 🎉 CONGRATULATIONS ! 🎉
