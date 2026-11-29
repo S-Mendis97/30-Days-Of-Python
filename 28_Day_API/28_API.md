@@ -153,6 +153,7 @@ The GET, POST, PUT and DELETE are the HTTP request methods which we are going to
 
 4. DELETE: Removes data
 
+
 ## 💻 Exercises: Day 28
 
 1. Read about API and HTTP
